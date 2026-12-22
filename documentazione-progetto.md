@@ -1,3 +1,4 @@
+**Stato avanzamento:** Lezione 3 — Diagramma delle classi
 # Documentazione del Progetto: Matter Simulator 3D — Physics Engine 2.0
 
 > **Come compilare questo template:** inserisci solo `{{DA COMPILARE: Nome e Cognome}}` e `{{DA COMPILARE: Classe}}`. Il resto del documento è già impostato come base per le prossime esercitazioni.
