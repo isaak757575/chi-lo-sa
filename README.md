@@ -1,1 +1,1 @@
-# chi-lo-sa
+- [x] **Lezione 3:** Diagramma delle classi
